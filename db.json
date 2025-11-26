@@ -1,0 +1,426 @@
+{
+    "products": [
+        {
+            "id": "20001",
+            "name": "PlayStation 5 Standard Edition",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/51VHiQ%2BLrsL._SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "Next-gen gaming console with ultra-fast SSD and 4K gaming support.",
+            "seller": "Sony"
+        },
+        {
+            "id": "20002",
+            "name": "Apple AirPods Pro (2nd Gen, USB-C)",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "True wireless earbuds with active noise cancellation and spatial audio.",
+            "seller": "Apple"
+        },
+        {
+            "id": "20003",
+            "name": "Samsung Galaxy S24 Ultra 256GB",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/71WcjsOVOmL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "Flagship Android smartphone with AI camera and S Pen support.",
+            "seller": "Samsung"
+        },
+        {
+            "id": "20004",
+            "name": "Logitech MX Master 3S Performance Mouse",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61xKiCADfpL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "Ergonomic wireless mouse with MagSpeed scroll and 8K DPI sensor.",
+            "seller": "Logitech"
+        },
+        {
+            "id": "20005",
+            "name": "Sony WH-1000XM5 Wireless Headphones",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61ULAZmt9NL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "Premium over-ear noise cancelling headphones with 30-hour battery.",
+            "seller": "Sony"
+        },
+        {
+            "id": "20006",
+            "name": "Xbox Series X 1TB Console",
+            "imageUrls": [],
+            "description": "Powerful 4K gaming console with quick resume and 1TB SSD storage.",
+            "seller": "Microsoft"
+        },
+        {
+            "id": "20007",
+            "name": "PlayStation 5 Digital Edition",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/51VHiQ%2BLrsL._SX342_SY445_QL70_ML2_.jpg",
+                "https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "Disc-free PS5 console built for digital game collections.",
+            "seller": "Sony"
+        },
+        {
+            "id": "20008",
+            "name": "Nintendo Switch OLED Model",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/71WcjsOVOmL._AC_SY300_SX300_QL70_ML2_.jpg",
+                "https://m.media-amazon.com/images/I/61xKiCADfpL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "Hybrid console with vivid 7-inch OLED screen.",
+            "seller": "Nintendo"
+        },
+        {
+            "id": "20009",
+            "name": "Gaming Starter Bundle",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61ULAZmt9NL._AC_SY300_SX300_QL70_ML2_.jpg",
+                "https://m.media-amazon.com/images/I/51VHiQ%2BLrsL._SX342_SY445_QL70_ML2_.jpg",
+                "https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "Bundle with wireless headset, console, and accessories.",
+            "seller": "GameHub"
+        },
+        {
+            "id": "20010",
+            "name": "Bluetooth Noise Cancelling Earbuds",
+            "imageUrls": [],
+            "description": "Compact earbuds with ANC and long-lasting battery.",
+            "seller": "SoundCore"
+        },
+        {
+            "id": "20011",
+            "name": "PlayStation 5 Slim Console",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/51VHiQ%2BLrsL._SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "Slimmer PS5 design with the same next-gen performance.",
+            "seller": "Sony"
+        },
+        {
+            "id": "20012",
+            "name": "AirPods Pro 2 with MagSafe Case",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "Wireless earbuds with MagSafe charging and adaptive noise control.",
+            "seller": "Apple"
+        },
+        {
+            "id": "20013",
+            "name": "Galaxy S24 Ultra Titanium Black",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/71WcjsOVOmL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "High-end Android phone with 200MP camera and 100x zoom.",
+            "seller": "Samsung"
+        },
+        {
+            "id": "20014",
+            "name": "MX Master 3S Office Edition",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61xKiCADfpL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "Silent-click wireless mouse optimized for productivity workflows.",
+            "seller": "Logitech"
+        },
+        {
+            "id": "20015",
+            "name": "WH-1000XM5 Silver Edition",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61ULAZmt9NL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "Silver wireless headphones with adaptive noise control and Alexa.",
+            "seller": "Sony"
+        },
+        {
+            "id": "20016",
+            "name": "Xbox Series S Digital Console",
+            "imageUrls": [],
+            "description": "Compact all-digital console optimized for 1440p gaming.",
+            "seller": "Microsoft"
+        },
+        {
+            "id": "20017",
+            "name": "PS5 DualSense Gaming Pack",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/51VHiQ%2BLrsL._SX342_SY445_QL70_ML2_.jpg",
+                "https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "PlayStation 5 console plus extra DualSense controller.",
+            "seller": "Sony"
+        },
+        {
+            "id": "20018",
+            "name": "Nintendo Switch OLED Family Set",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/71WcjsOVOmL._AC_SY300_SX300_QL70_ML2_.jpg",
+                "https://m.media-amazon.com/images/I/61xKiCADfpL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "OLED Switch console with two wireless controllers.",
+            "seller": "Nintendo"
+        },
+        {
+            "id": "20019",
+            "name": "Premium Streaming & Gaming Kit",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61ULAZmt9NL._AC_SY300_SX300_QL70_ML2_.jpg",
+                "https://m.media-amazon.com/images/I/51VHiQ%2BLrsL._SX342_SY445_QL70_ML2_.jpg",
+                "https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "Includes a console, wireless headset, and microphone.",
+            "seller": "StreamLab"
+        },
+        {
+            "id": "20020",
+            "name": "Wireless Earbuds with Charging Case",
+            "imageUrls": [],
+            "description": "Lightweight earbuds with wireless charging and water resistance.",
+            "seller": "SoundCore"
+        },
+        {
+            "id": "20021",
+            "name": "PlayStation 5 Launch Bundle",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/51VHiQ%2BLrsL._SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "PS5 console plus physical copy of a launch title.",
+            "seller": "Sony"
+        },
+        {
+            "id": "20022",
+            "name": "AirPods Pro 2 Noise Cancelling Earbuds",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "Wireless earbuds with improved ANC and adaptive audio.",
+            "seller": "Apple"
+        },
+        {
+            "id": "20023",
+            "name": "Galaxy S24 Ultra Creator Edition",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/71WcjsOVOmL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "Creator-focused phone with advanced photo and video tools.",
+            "seller": "Samsung"
+        },
+        {
+            "id": "20024",
+            "name": "MX Master 3S Multi-Device Mouse",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61xKiCADfpL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "Connects to up to three devices with seamless switching.",
+            "seller": "Logitech"
+        },
+        {
+            "id": "20025",
+            "name": "WH-1000XM5 Travel Headphone Kit",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61ULAZmt9NL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "Noise cancelling headphones with travel case and cables.",
+            "seller": "Sony"
+        },
+        {
+            "id": "20026",
+            "name": "Xbox Series X Ultimate Pack",
+            "imageUrls": [],
+            "description": "Series X console with extra controller and 3-month pass.",
+            "seller": "Microsoft"
+        },
+        {
+            "id": "20027",
+            "name": "PS5 Console & AirPods Audio Pack",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/51VHiQ%2BLrsL._SX342_SY445_QL70_ML2_.jpg",
+                "https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "Bundle pairing a PS5 with premium Apple earbuds.",
+            "seller": "TechOutlet"
+        },
+        {
+            "id": "20028",
+            "name": "Switch OLED Party Bundle",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/71WcjsOVOmL._AC_SY300_SX300_QL70_ML2_.jpg",
+                "https://m.media-amazon.com/images/I/61xKiCADfpL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "OLED Switch with multiplayer party games included.",
+            "seller": "Nintendo"
+        },
+        {
+            "id": "20029",
+            "name": "Creator Studio Headphone & Console Kit",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61ULAZmt9NL._AC_SY300_SX300_QL70_ML2_.jpg",
+                "https://m.media-amazon.com/images/I/51VHiQ%2BLrsL._SX342_SY445_QL70_ML2_.jpg",
+                "https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "Streaming-focused combo with console and studio headphones.",
+            "seller": "StreamLab"
+        },
+        {
+            "id": "20030",
+            "name": "Compact True Wireless Earbuds",
+            "imageUrls": [],
+            "description": "In-ear Bluetooth earbuds with compact charging case.",
+            "seller": "SoundCore"
+        },
+        {
+            "id": "20031",
+            "name": "PlayStation 5 Pro Controller Pack",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/51VHiQ%2BLrsL._SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "PS5 console with high-performance pro controller.",
+            "seller": "Sony"
+        },
+        {
+            "id": "20032",
+            "name": "AirPods Pro 2 Fitness Edition",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "Sweat-resistant AirPods Pro with secure fit for workouts.",
+            "seller": "Apple"
+        },
+        {
+            "id": "20033",
+            "name": "Galaxy S24 Ultra Photography Kit",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/71WcjsOVOmL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "Includes Galaxy S24 Ultra and clip-on photography accessories.",
+            "seller": "Samsung"
+        },
+        {
+            "id": "20034",
+            "name": "MX Master 3S Creative Edition",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61xKiCADfpL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "Customizable mouse designed for creators and designers.",
+            "seller": "Logitech"
+        },
+        {
+            "id": "20035",
+            "name": "WH-1000XM5 Office Headset Pack",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61ULAZmt9NL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "Noise cancelling headphones tuned for calls and focus.",
+            "seller": "Sony"
+        },
+        {
+            "id": "20036",
+            "name": "Xbox Series S Starter Set",
+            "imageUrls": [],
+            "description": "Includes Series S console and one wireless controller.",
+            "seller": "Microsoft"
+        },
+        {
+            "id": "20037",
+            "name": "PS5 Streaming Creator Bundle",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/51VHiQ%2BLrsL._SX342_SY445_QL70_ML2_.jpg",
+                "https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "PS5 with camera and wireless mic for streaming.",
+            "seller": "Sony"
+        },
+        {
+            "id": "20038",
+            "name": "Nintendo Switch OLED Travel Set",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/71WcjsOVOmL._AC_SY300_SX300_QL70_ML2_.jpg",
+                "https://m.media-amazon.com/images/I/61xKiCADfpL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "Includes Switch OLED, case, and travel charger.",
+            "seller": "Nintendo"
+        },
+        {
+            "id": "20039",
+            "name": "Premium Gamer Audio Combo",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61ULAZmt9NL._AC_SY300_SX300_QL70_ML2_.jpg",
+                "https://m.media-amazon.com/images/I/51VHiQ%2BLrsL._SX342_SY445_QL70_ML2_.jpg",
+                "https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "High-end headset, console, and wireless earbuds bundle.",
+            "seller": "GameHub"
+        },
+        {
+            "id": "20040",
+            "name": "Everyday Bluetooth Earbuds",
+            "imageUrls": [],
+            "description": "Affordable wireless earbuds with touch controls.",
+            "seller": "SoundCore"
+        },
+        {
+            "id": "20041",
+            "name": "PlayStation 5 Racing Bundle",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/51VHiQ%2BLrsL._SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "PS5 with racing wheel and popular racing title.",
+            "seller": "Sony"
+        },
+        {
+            "id": "20042",
+            "name": "AirPods Pro 2 Travel Kit",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "Includes AirPods Pro 2, travel case, and charging cable.",
+            "seller": "Apple"
+        },
+        {
+            "id": "20043",
+            "name": "Galaxy S24 Ultra Productivity Pack",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/71WcjsOVOmL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "Galaxy S24 Ultra with productivity apps and note accessories.",
+            "seller": "Samsung"
+        },
+        {
+            "id": "20044",
+            "name": "MX Master 3S Business Edition",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61xKiCADfpL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "Business-focused wireless mouse with advanced security options.",
+            "seller": "Logitech"
+        },
+        {
+            "id": "20045",
+            "name": "WH-1000XM5 Music Lover Bundle",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/61ULAZmt9NL._AC_SY300_SX300_QL70_ML2_.jpg"
+            ],
+            "description": "Headphones with streaming service trial and carry case.",
+            "seller": "Sony"
+        },
+        {
+            "id": "20046",
+            "name": "Xbox Series X Game Pass Bundle",
+            "imageUrls": [],
+            "description": "Series X console with 3 months of Game Pass Ultimate.",
+            "seller": "Microsoft"
+        },
+        {
+            "id": "20047",
+            "name": "PS5 Ultimate Multiplayer Pack",
+            "imageUrls": [
+                "https://m.media-amazon.com/images/I/51VHiQ%2BLrsL._SX342_SY445_QL70_ML2_.jpg",
+                "https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_SX342_SY445_QL70_ML2_.jpg"
+            ],
+            "description": "PS5 console, extra controllers, and online subscription.",
+            "seller": "Sony"
+        }
+    ]
+}
