@@ -11,4 +11,19 @@ async function fetchProducts() {
 
 const products = await fetchProducts();
 // Your code to transform the products data and log the result goes here
-console.log(products);
+
+const productsBySeller = {}
+
+for (let i = 0; i < products.length; i++) {
+    let product = products[i]
+    let seller = product.seller
+
+    if (seller in productsBySeller) {
+        productsBySeller[seller].push(product)
+    } else {
+        productsBySeller[seller] = [product]
+    }
+}
+
+console.log(productsBySeller)
+//console.log(products);

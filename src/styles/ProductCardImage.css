@@ -1,0 +1,120 @@
+/* Swiper navigation button styles */
+.product-images .swiper-button-prev,
+.product-images .swiper-button-next {
+	width: 20px;
+	height: 20px;
+	color: #888;
+}
+
+.product-images .swiper-button-prev {
+	left: 15px;
+}
+
+.product-images .swiper-button-next {
+	right: 15px;
+}
+
+.product-images .swiper-button-prev,
+.product-images .swiper-button-next {
+	--swiper-navigation-size: 14px !important;
+}
+
+.product-images .swiper-button-prev:after,
+.product-images .swiper-button-next:after {
+	font-size: 14px !important;
+	font-weight: bold;
+	color: #888;
+}
+
+.product-images .swiper-button-prev:hover,
+.product-images .swiper-button-next:hover {
+	color: #999;
+}
+
+/* Hide disabled arrows at edges */
+.product-images .swiper-button-disabled {
+	display: none !important;
+}
+
+/* Product images container */
+.product-images {
+	position: relative;
+	width: 100%;
+	border-radius: 8px;
+	display: flex;
+	gap: 12px;
+	margin-bottom: 16px;
+	overflow-x: auto;
+}
+
+/* No images available state */
+.no-images-available {
+	position: relative;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+	height: 200px;
+	background: #f5f5f5;
+	border-radius: 8px;
+	color: #999;
+	font-size: 14px;
+}
+
+/* Loading state */
+.images-loading {
+	position: relative;
+	justify-content: center;
+	align-items: center;
+	display: flex;
+	min-height: 250px;
+	background: #f5f5f5;
+	border-radius: 8px;
+}
+
+.loading-spinner {
+	width: 24px;
+	height: 24px;
+	border: 3px solid #e0e0e0;
+	border-top: 3px solid #999;
+	border-radius: 50%;
+	animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+	0% { transform: rotate(0deg); }
+	100% { transform: rotate(360deg); }
+}
+
+/* Swiper container */
+.product-images .swiper {
+	border-radius: 8px;
+}
+
+/* Slide content container */
+.product-images .swiper-slide > div {
+	height: 200px;
+	width: 100%;
+	background: #f5f5f5;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+/* Product images */
+.product-images .product-image {
+	max-width: 100%;
+	max-height: 100%;
+	object-fit: contain;
+	border-radius: 8px;
+}
+
+/* Swiper pagination bullet styles */
+.product-images .swiper-pagination-bullet {
+	background-color: rgba(200, 200, 200, 0.7);
+	opacity: 0.5;
+}
+
+.product-images .swiper-pagination-bullet-active {
+	background-color: #888;
+	opacity: 1;
+}

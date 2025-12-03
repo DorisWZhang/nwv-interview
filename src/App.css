@@ -1,51 +1,6 @@
-.container {
-  max-width: 600px;
-  margin: 0 auto;
-  padding: 20px;
-  font-family: system-ui, -apple-system, sans-serif;
-}
-
-.product-card {
-  background: #fff;
-  border-radius: 12px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-  padding: 24px;
-}
-
-.product-card h1 {
-  margin: 0 0 8px 0;
-  font-size: 1.5rem;
-  color: #333;
-}
-
-.product-id {
-  color: #888;
-  font-size: 0.875rem;
-  margin-bottom: 16px;
-}
-
-.product-images {
+.main-container {
   display: flex;
-  gap: 12px;
-  margin-bottom: 16px;
-  overflow-x: auto;
-}
-
-.product-image {
-  width: 150px;
-  height: 150px;
-  object-fit: cover;
-  border-radius: 8px;
-  border: 1px solid #eee;
-}
-
-.product-description {
-  color: #555;
-  line-height: 1.6;
-  margin-bottom: 16px;
-}
-
-.product-seller {
-  color: #666;
-  font-size: 0.9rem;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
 }
